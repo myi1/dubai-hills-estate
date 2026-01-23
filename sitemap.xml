@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <url>
+        <loc>https://dubai-hills.remaxhub.ae/</loc>
+        <lastmod>2025-01-23</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://dubai-hills.remaxhub.ae/assets/hero-banner.png</image:loc>
+            <image:title>Dubai Hills Estate Golf Course View</image:title>
+            <image:caption>Panoramic view of Dubai Hills Estate with golf course and Dubai skyline</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://dubai-hills.remaxhub.ae/assets/Remax_Hub_Logo.png</image:loc>
+            <image:title>RE/MAX Hub Dubai Logo</image:title>
+        </image:image>
+    </url>
+</urlset>

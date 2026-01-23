@@ -1,0 +1,11 @@
+# Robots.txt for Dubai Hills Estate Landing Page
+# https://dubai-hills.remaxhub.ae/
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://dubai-hills.remaxhub.ae/sitemap.xml
+
+# Crawl-delay for polite crawling (optional)
+Crawl-delay: 1

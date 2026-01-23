@@ -1,0 +1,27 @@
+{
+    "name": "Dubai Hills Estate - RE/MAX Hub",
+    "short_name": "Dubai Hills",
+    "description": "Off-plan apartments in Dubai Hills Estate by Emaar. Starting from AED 1.06M with flexible payment plans.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#f6f4ee",
+    "theme_color": "#1a4d2e",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "assets/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "assets/android-chrome-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": ["business", "lifestyle"],
+    "lang": "en-AE",
+    "dir": "ltr"
+}
